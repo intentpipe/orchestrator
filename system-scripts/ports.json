@@ -11,5 +11,9 @@
   "quorum": {
     "backend": { "port": 8820, "health": "/healthz", "url": "https://quorum-api.squadrafrizzante.com", "repo": "core" },
     "frontend": { "port": 3032, "health": "/", "url": "https://quorum.squadrafrizzante.com", "repo": "app" }
+  },
+  "quick-eats": {
+    "backend": { "port": 8870, "health": "/health", "url": "https://quick-eats-api.squadrafrizzante.com", "repo": "core" },
+    "frontend": { "port": 3034, "health": "/", "url": "https://quick-eats.squadrafrizzante.com", "repo": "app" }
   }
 }
